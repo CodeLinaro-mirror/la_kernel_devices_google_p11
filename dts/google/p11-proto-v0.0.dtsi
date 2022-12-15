@@ -1,0 +1,69 @@
+// SPDX-License-Identifier: GPL-2.0
+
+#include "../google-dts-base/sw5100-rt595.dtsi"
+#include "../google-dts-base/sw5100-modem.dtsi"
+#include "../google-dts-base/sw5100-common-memory.dtsi"
+#include "../vendor/qcom/monaco-haptics-fifo-data.dtsi"
+
+#include "../google-dts-base/sw5100-nanohub.dtsi"
+#include "p11-boe-display.dtsi"
+#include "p11-touch.dtsi"
+#include "eos-nfc-v2.dtsi"
+#include "../google-dts-base/sw5100-mcu.dtsi"
+#include "eos-uwb-v2.dtsi"
+#include "p11-haptics.dtsi"
+
+&pm5100_gpios {
+	#gpio-cells = <2>;
+};
+
+&dsi_rm690c0_amoled_17_cmd {
+	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_nolab_amoled>;
+	qcom,platform-reset-gpio = <&pm5100_gpios 2 0>;
+	qcom,platform-reset-gpio-always-on;
+};
+
+&sde_dsi {
+	qcom,dsi-default-panel = <&dsi_rm690c0_amoled_17_cmd>;
+};
+
+&monaco_batterydata {
+	#include "qbg-battery-profile-eos-id100-ntc100-310mAh.dtsi"
+	#include "qbg-battery-profile-eos-id39-ntc100-310mAh.dtsi"
+	#include "qbg-battery-profile-p11-id56-ntc100-331mAh.dtsi"
+};
+
+&mcu {
+	board_type = "p11_p0";
+};
+
+&sensorhub {
+	sensorhub,firmware = "mcu_p11_p0.bin";
+};
+
+&pm5100_l20 {
+	regulator-always-on;
+	qcom,init-enable = <1>;
+};
+
+&pm5100_l21 {
+	regulator-always-on;
+	qcom,init-enable = <1>;
+};
+
+&pmx_sde {
+	sde_dsi_pv0_0: sde_dsi_pv0_0 {
+		pinconf {
+			pins = "gpio1", "gpio2";
+			function = "normal";
+			qcom,drive-strength = <PMIC_GPIO_STRENGTH_HIGH>;
+			bias-disable;
+			output-high;
+		};
+	};
+};
+
+&sde_dsi {
+	pinctrl-0 = <&sde_dsi_pv0_0 &sde_te_active>;
+	pinctrl-1 = <&sde_dsi_pv0_0 &sde_te_suspend>;
+};

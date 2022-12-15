@@ -1,0 +1,49 @@
+KERNEL_DIR=private/msm-google
+DEVICE_MODULES_DIR=private/google-modules/soc/msm
+# Compute the path of this project relative to KERNEL_DIR
+DEVICE_MODULES_REL_DIR=$(rel_path ${DEVICE_MODULES_DIR} ${KERNEL_DIR})
+
+GKI_FRAGMENT_DEFCONFIG=${ROOT_DIR}/private/devices/google/p11/p11_gki.fragment
+
+. ${ROOT_DIR}/${DEVICE_MODULES_DIR}/build.config.sw5100
+
+MAKE_GOALS+="
+modules
+dtbs
+"
+
+DTS_EXT_DIR="private/devices/google/p11/dts"
+BUILD_DTBO_IMG=1
+MKDTIMG_FLAGS="--page_size=4096 --id=/:board_id --rev=/:board_rev"
+# These paths need to be relative to KERNEL_DIR.
+MKDTIMG_DTBOS="
+../devices/google/p11/dts/google/*.dtbo
+"
+
+FILES+=""
+
+# Concatenate vendor_kernel_boot_modules.sw5100 (platform common) and vendor_kernel_boot_modules.p11 (device specified) into one file
+POST_KERNEL_BUILD_CMDS="concat_vendor_kernel_boot_modules"
+function concat_vendor_kernel_boot_modules() {
+  cat ${DEVICE_MODULES_DIR}/vendor_kernel_boot_modules.sw5100 \
+    private/devices/google/p11/vendor_kernel_boot_modules.p11 > \
+    ${OUT_DIR}/vendor_kernel_boot_modules.concat
+  MODULES_LIST=${OUT_DIR}/vendor_kernel_boot_modules.concat
+}
+
+EXT_MODULES+="
+private/google-modules/modem/modemsmem
+private/google-modules/nanohub
+private/google-modules/sound/mcu_mic_codec
+private/google-modules/uwb/nxp/sr100
+"
+
+if false; then
+EXT_MODULES+="
+private/google-modules/bms/misc
+private/google-modules/bms
+private/google-modules/nfc/nxp/snxxx
+private/google-modules/touch/novatek_touch/nt38350
+private/google-modules/touch/parade_touch/tma525c
+"
+fi

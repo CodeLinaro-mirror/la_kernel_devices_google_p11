@@ -1,0 +1,5 @@
+DEVICE_MODULES_DIR=private/google-modules/soc/msm
+
+. ${ROOT_DIR}/${DEVICE_MODULES_DIR}/build.config.sw5100.debug
+
+SYSTEM_DLKM_MODULES_BLOCKLIST=private/devices/google/p11/system_dlkm.blocklist.p11

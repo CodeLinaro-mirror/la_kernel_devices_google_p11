@@ -1,0 +1,73 @@
+// SPDX-License-Identifier: GPL-2.0
+
+&pm5100_sdam_2 {
+	#address-cells = <1>;
+	#size-cells = <1>;
+
+	hap_cl_brake: cl_brake@7c {
+		reg = <0x7c 0x1>;
+		bits = <0 8>;
+	};
+};
+
+&pm5100_haptics {
+
+	nvmem-cell-names = "hap_cl_brake";
+	nvmem-cells = <&hap_cl_brake>;
+	nvmem-names = "hap_cfg_sdam";
+	nvmem = <&pm5100_sdam_23>;
+	qcom,vmax-mv = <3200>; // ~Vrms = 2V for LRA
+	qcom,lra-period-us = <5000>;
+	status = "okay";
+
+	effect_1 {
+		/* DOUBLE_CLICK */
+		qcom,effect-id = <1>;
+		qcom,wf-vmax-mv = <4800>;
+		qcom,wf-pattern-data =  <0x07f  S_PERIOD_T_LRA_X_4  0>,
+					<0x0ef  S_PERIOD_T_LRA_X_4  0>,
+					<0x1ef  S_PERIOD_T_LRA_X_4  0>,
+					<0x00f  S_PERIOD_T_LRA_X_8  0>,
+					<0x00f  S_PERIOD_T_LRA_X_8  0>,
+					<0x07f  S_PERIOD_T_LRA_X_4  0>,
+					<0x0ef  S_PERIOD_T_LRA_X_4  0>,
+					<0x1ef  S_PERIOD_T_LRA_X_4  0>;
+		qcom,wf-pattern-period-us = <4167>;
+		qcom,wf-brake-pattern = /bits/ 8 <0x0 0x0 0x0>;
+		qcom,wf-auto-res-disable;
+	};
+
+	effect_2 {
+		/* TICK */
+		qcom,effect-id = <2>;
+		qcom,wf-vmax-mv = <4800>;
+		qcom,wf-pattern-data =  <0x01f  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x03f  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x05f  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x07f  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x17f  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x15f  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x13f  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x11f  S_PERIOD_T_LRA_DIV_4  0>;
+		qcom,wf-pattern-period-us = <4167>;
+		qcom,wf-brake-pattern = /bits/ 8 <0x0 0x0 0x0>;
+		qcom,wf-auto-res-disable;
+	};
+
+	effect_5 {
+		/* HEAVY CLICK */
+		qcom,effect-id = <5>;
+		qcom,wf-vmax-mv = <4800>;
+		qcom,wf-pattern-data =  <0x02f  S_PERIOD_T_LRA_X_2  0>,
+					<0x06f  S_PERIOD_T_LRA_X_2  0>,
+					<0x0af  S_PERIOD_T_LRA_X_2  0>,
+					<0x0ef  S_PERIOD_T_LRA_X_2  0>,
+					<0x1ef  S_PERIOD_T_LRA_X_2  0>,
+					<0x1af  S_PERIOD_T_LRA_X_2  0>,
+					<0x16f  S_PERIOD_T_LRA_X_2  0>,
+					<0x12f  S_PERIOD_T_LRA_X_2  0>;
+		qcom,wf-pattern-period-us = <4167>;
+		qcom,wf-brake-pattern = /bits/ 8 <0x0 0x0 0x0>;
+		qcom,wf-auto-res-disable;
+	};
+};
