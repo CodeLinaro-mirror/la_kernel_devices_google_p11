@@ -23,12 +23,20 @@ MKDTIMG_DTBOS="
 FILES+=""
 
 # Concatenate vendor_kernel_boot_modules.sw5100 (platform common) and vendor_kernel_boot_modules.p11 (device specified) into one file
-POST_KERNEL_BUILD_CMDS="concat_vendor_kernel_boot_modules"
+append_cmd POST_KERNEL_BUILD_CMDS "concat_vendor_kernel_boot_modules"
 function concat_vendor_kernel_boot_modules() {
   cat ${DEVICE_MODULES_DIR}/vendor_kernel_boot_modules.sw5100 \
     private/devices/google/p11/vendor_kernel_boot_modules.p11 > \
     ${OUT_DIR}/vendor_kernel_boot_modules.concat
   MODULES_LIST=${OUT_DIR}/vendor_kernel_boot_modules.concat
+}
+
+append_cmd POST_KERNEL_BUILD_CMDS "concat_vendor_dlkm_blocklist"
+function concat_vendor_dlkm_blocklist() {
+  cat ${DEVICE_MODULES_DIR}/vendor_dlkm.blocklist.sw5100 \
+    private/devices/google/p11/vendor_dlkm.blocklist.p11 > \
+    ${OUT_DIR}/vendor_dlkm_blocklist.concat
+  VENDOR_DLKM_MODULES_BLOCKLIST=${OUT_DIR}/vendor_dlkm_blocklist.concat
 }
 
 EXT_MODULES+="
@@ -43,7 +51,6 @@ private/google-modules/uwb/nxp/sr100
 
 if false; then
 EXT_MODULES+="
-private/google-modules/nfc/nxp/snxxx
 private/google-modules/touch/novatek_touch/nt38350
 private/google-modules/touch/parade_touch/tma525c
 "
