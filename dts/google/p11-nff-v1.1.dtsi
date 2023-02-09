@@ -54,7 +54,7 @@
 };
 
 &thermal_zones {
-	audio-therm-usr {
+	audio-therm {
 		status = "disable";
 	};
 };
