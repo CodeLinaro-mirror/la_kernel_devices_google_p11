@@ -71,3 +71,10 @@
 		qcom,wf-auto-res-disable;
 	};
 };
+
+&monaco_snd {
+	asoc-codec  = <&stub_codec>, <&bolero>,
+			<&besbev_codec>, <&mcu_mic_codec>;
+	asoc-codec-names = "msm-stub-codec.1", "bolero_codec",
+				"besbev_codec", "mcu_mic_codec";
+};
