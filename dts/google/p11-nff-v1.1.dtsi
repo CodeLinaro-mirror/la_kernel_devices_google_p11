@@ -6,9 +6,7 @@
 #include "../vendor/qcom/monaco-haptics-fifo-data.dtsi"
 
 #include "../google-dts-base/sw5100-nanohub.dtsi"
-#include "eos-sde-display.dtsi"
-#include "p11-boe-display.dtsi"
-#include "eos-touch.dtsi"
+#include "p11-sde-display.dtsi"
 #include "p11-touch.dtsi"
 #include "eos-nfc-v2.dtsi"
 #include "../google-dts-base/sw5100-mcu.dtsi"
@@ -19,12 +17,6 @@
 	#gpio-cells = <2>;
 };
 
-&dsi_wf012fb_amoled_12_cmd {
-	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_nolab_amoled>;
-	qcom,platform-reset-gpio = <&pm5100_gpios 2 0>;
-	qcom,platform-reset-gpio-always-on;
-};
-
 &dsi_rm690c0_amoled_17_cmd {
 	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_nolab_amoled>;
 	qcom,platform-reset-gpio = <&pm5100_gpios 2 0>;
@@ -32,16 +24,10 @@
 };
 
 &sde_dsi {
-	qcom,dsi-default-panel = <&dsi_wf012fb_amoled_12_cmd>;
-};
-
-&novatek {
-	panel = <&dsi_wf012fb_amoled_12_cmd>;
+	qcom,dsi-default-panel = <&dsi_rm690c0_amoled_17_cmd>;
 };
 
 &monaco_batterydata {
-	#include "qbg-battery-profile-eos-id100-ntc100-310mAh.dtsi"
-	#include "qbg-battery-profile-eos-id39-ntc100-310mAh.dtsi"
 	#include "qbg-battery-profile-p11-id56-ntc100-331mAh.dtsi"
 };
 

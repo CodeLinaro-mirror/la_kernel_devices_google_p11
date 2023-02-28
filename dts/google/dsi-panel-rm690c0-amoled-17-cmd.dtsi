@@ -62,6 +62,8 @@
 				qcom,mdss-dsi-v-bottom-border = <0>;
 
 				qcom,mdss-dsi-on-command = [
+					15 01 00 00 00 00 02 fe 42 /* Page select */
+					15 01 00 00 00 00 02 00 00 /* Set AOD DBV 0x51 */
 					15 01 00 00 00 00 02 fe 00 /* Page select */
 					/* Set column start addr */
 					39 01 00 00 00 00 05 2A 00 28 01 B9
@@ -75,11 +77,6 @@
 					05 01 00 00 00 00 02 29 00 /* Display on */
 				];
 				qcom,mdss-dsi-off-command = [
-					/* enable fast discharge, wait 34ms */
-					15 01 00 00 00 00 02 fe 80
-					15 01 00 00 00 00 02 b4 40
-					15 01 00 00 22 00 02 af 05
-					15 01 00 00 00 00 02 fe 00
 					05 01 00 00 00 00 02 28 00 /* Display off */
 					05 01 00 00 54 00 02 10 00 /* Sleep in, wait 84ms */
 				];

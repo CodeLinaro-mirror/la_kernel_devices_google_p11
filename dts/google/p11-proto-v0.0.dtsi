@@ -6,7 +6,7 @@
 #include "../vendor/qcom/monaco-haptics-fifo-data.dtsi"
 
 #include "../google-dts-base/sw5100-nanohub.dtsi"
-#include "p11-boe-display.dtsi"
+#include "p11-sde-display.dtsi"
 #include "p11-touch.dtsi"
 #include "eos-nfc-v2.dtsi"
 #include "../google-dts-base/sw5100-mcu.dtsi"
@@ -28,8 +28,6 @@
 };
 
 &monaco_batterydata {
-	#include "qbg-battery-profile-eos-id100-ntc100-310mAh.dtsi"
-	#include "qbg-battery-profile-eos-id39-ntc100-310mAh.dtsi"
 	#include "qbg-battery-profile-p11-id56-ntc100-331mAh.dtsi"
 };
 

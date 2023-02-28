@@ -16,7 +16,7 @@
 	nvmem-cells = <&hap_cl_brake>;
 	nvmem-names = "hap_cfg_sdam";
 	nvmem = <&pm5100_sdam_23>;
-	qcom,vmax-mv = <3200>; // ~Vrms = 2V for LRA
+	qcom,vmax-mv = <2828>; // ~Vrms = 2V for LRA
 	qcom,lra-period-us = <5000>;
 	status = "okay";
 

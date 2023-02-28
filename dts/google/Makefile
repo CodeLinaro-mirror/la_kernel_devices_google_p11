@@ -2,9 +2,10 @@
 
 p11_lte_overlays := \
 	p11-nff-v1.1-overlay.dtbo \
-	p11-proto-v0.0-overlay.dtbo \
+	p11-nff-v2.0-overlay.dtbo \
 	p11-proto-v1.0-overlay.dtbo \
-	old-p11-nff-v1.1-overlay.dtbo
+	p11-proto-v0.0-overlay.dtbo \
+	p11-evt-v1.0-overlay.dtbo
 
 p11_lte_dtb := ../google-dts-base/sw5100.dtb
 

@@ -95,6 +95,8 @@
 		pinctrl-1 = <&pt_ts_int_suspend &pt_ts_reset_suspend>;
 		pinctrl-2 = <&pt_ts_release>;
 
+		panel = <&dsi_rm690c0_amoled_17_cmd>;
+
 		parade,core {
 			parade,name = "pt_core";
 
@@ -110,10 +112,9 @@
 			 * PT_CORE_FLAG_SKIP_RUNTIME = 0x20
 			 * PT_CORE_FLAG_SKIP_RESUME = 0x40
 			 */
-			parade,flags = <6>;
-			/* PT_CORE_EWG_NONE */
-			//monaco uses 1
-			parade,easy_wakeup_gesture = <0>;
+			parade,flags = <0x24>;
+			/* PT_CORE_EWG_TAP_TAP */
+			parade,easy_wakeup_gesture = <1>;
 			/* 0:AUTO 1:PIP1_ONLY 2:PIP2_CAPABLE*/
 			parade,config_dut_generation = <1>;
 			/* 0:False 1:True*/
@@ -124,7 +125,7 @@
 			 * PT_PANEL_ID_BY_SYS_INFO  = 0x02
 			 * PT_PANEL_ID_BY_MFG_DATA  = 0x04
 			 */
-			parade,panel_id_support = <0>;
+			parade,panel_id_support = <0x04>;
 			/* 0:PIP, 1: Hybrid HID, 2: pure HID */
 			parade,protocol_mode = <0>;
 
