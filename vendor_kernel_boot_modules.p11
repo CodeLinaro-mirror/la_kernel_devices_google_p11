@@ -2,3 +2,14 @@
 # p11 specific modules loaded during first stage init from vendor_kernel_boot
 # (platform common modules are from vendor_kernel_boot_modules.sw5100)
 #
+eud.ko
+dwc3-msm.ko
+phy-generic.ko
+phy-msm-snps-hs.ko
+qpnp-smblite-main.ko
+gvotable.ko
+qcom_ipc_logging.ko
+qcom-vadc-common.ko
+qcom-spmi-adc5-gen3.ko
+pinctrl-spmi-gpio.ko
+panel_event_notifier.ko
