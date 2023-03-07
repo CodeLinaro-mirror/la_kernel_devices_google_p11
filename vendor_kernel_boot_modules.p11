@@ -7,9 +7,16 @@ dwc3-msm.ko
 phy-generic.ko
 phy-msm-snps-hs.ko
 qpnp-smblite-main.ko
+qti-qbg-main.ko
 gvotable.ko
 qcom_ipc_logging.ko
 qcom-vadc-common.ko
 qcom-spmi-adc5-gen3.ko
 pinctrl-spmi-gpio.ko
 panel_event_notifier.ko
+qpnp-power-on.ko
+logbuffer.ko
+sw5100_bms.ko
+google-battery.ko
+google-bms.ko
+google-charger.ko
