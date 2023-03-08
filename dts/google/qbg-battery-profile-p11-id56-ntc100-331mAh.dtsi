@@ -12,7 +12,7 @@ qcom,qbg-battery-profile-p11-id56-ntc100-331mAh {
 	qcom,max-voltage-uv = <4450000>;
 	qcom,fastchg-current-ma = <400>;
 	/*@5, 0.005V, 4% */
-	qcom,checksum = <4650081>;
+	qcom,checksum = <4555681>;
 	qcom,soh-range = <0 100>;
 	/* Nominal_Impedance in 10nohm @ SOC 50% 25C* 0:fresh cell, 1: aged cell */
 	qcom,battery-impedance = <59514999 119029999>;
