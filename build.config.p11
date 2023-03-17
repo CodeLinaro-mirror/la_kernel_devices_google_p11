@@ -47,11 +47,11 @@ private/google-modules/modem/modemsmem
 private/google-modules/nanohub
 private/google-modules/sound/mcu_mic_codec
 private/google-modules/uwb/nxp/sr100
+private/google-modules/touch/parade_touch/tma525c
 "
 
 if false; then
 EXT_MODULES+="
 private/google-modules/touch/novatek_touch/nt38350
-private/google-modules/touch/parade_touch/tma525c
 "
 fi
