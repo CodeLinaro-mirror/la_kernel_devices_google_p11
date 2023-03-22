@@ -20,3 +20,11 @@ sw5100_bms.ko
 google-battery.ko
 google-bms.ko
 google-charger.ko
+msm_gpi.ko
+i2c-msm-geni.ko
+pt.ko
+pt_i2c.ko
+pt_loader.ko
+ptdevtree.ko
+pt_debug.ko
+pt_device_access.ko
