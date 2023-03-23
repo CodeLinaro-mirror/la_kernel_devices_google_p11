@@ -44,6 +44,16 @@
 		qcom,mdss-dsi-bl-min-level = <1>;
 		qcom,mdss-dsi-bl-max-level = <255>;
 
+		qcom,dsi-bl-aod-dbv-reg = <0x69>;
+		qcom,dsi-bl-inter-dbv-reg = <0x51>;
+		qcom,dsi-bl-step-list = <
+			0 5 9 14 19 23 28 33 37 40 44 49 52
+			57 62 68 72 75 79 82 84 88 92 95 101 105
+			110 115 121 124 129 137 139 143 147 152 155 160 165
+			168 174 179 182 186 191 195 199 206 209 213 216 221
+			224 229 231 235 240 247 250 253
+		>;
+
 		qcom,mdss-dsi-display-timings {
 			timing@0 {
 				qcom,mdss-dsi-panel-framerate = <60>;
@@ -62,8 +72,6 @@
 				qcom,mdss-dsi-v-bottom-border = <0>;
 
 				qcom,mdss-dsi-on-command = [
-					15 01 00 00 00 00 02 fe 42 /* Page select */
-					15 01 00 00 00 00 02 00 00 /* Set AOD DBV 0x51 */
 					15 01 00 00 00 00 02 fe 00 /* Page select */
 					/* Set column start addr */
 					39 01 00 00 00 00 05 2A 00 28 01 B9
@@ -84,17 +92,20 @@
 				qcom,mdss-dsi-off-command-state = "dsi_hs_mode";
 				qcom,mdss-dsi-lp1-command-state = "dsi_hs_mode";
 				qcom,mdss-dsi-lp1-command = [
+					15 01 00 00 11 00 02 53 20 /* Disable dimming, wait 17ms */
 					15 01 00 00 00 00 02 fe 00 /* Page select */
 					05 01 00 00 00 00 02 39 00 /* Enter idle */
 				];
 				qcom,mdss-dsi-lp2-command-state = "dsi_hs_mode";
 				qcom,mdss-dsi-lp2-command = [
+					15 01 00 00 11 00 02 53 20 /* Disable dimming, wait 17ms */
 					15 01 00 00 00 00 02 fe 00 /* Page select */
 					05 01 00 00 00 00 02 39 00 /* Enter idle */
 				];
 				qcom,mdss-dsi-nolp-command = [
 					15 01 00 00 00 00 02 fe 00 /* Page select */
-					05 01 00 00 1f 00 01 38 00 /* Exit idle */
+					05 01 00 00 22 00 02 38 00 /* Exit idle, wait 34ms */
+					15 01 00 00 00 00 02 53 28 /* Enable dimming */
 				];
 				qcom,mdss-dsi-hbm-on-command = [
 					15 01 00 00 00 00 02 fe 00 /* Page select */
