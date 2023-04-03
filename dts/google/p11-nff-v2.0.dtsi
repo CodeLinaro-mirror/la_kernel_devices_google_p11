@@ -49,6 +49,7 @@
 
 &monaco_batterydata {
 	#include "qbg-battery-profile-p11-id56-ntc100-331mAh.dtsi"
+	#include "qbg-battery-profile-p11-id39-ntc100-337mAh.dtsi"
 };
 
 &pmx_sde {
