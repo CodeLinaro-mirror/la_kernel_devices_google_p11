@@ -5,10 +5,7 @@
 qcom,qbg-battery-profile-p11-id39-ntc100-337mAh {
 	qcom,battery-type = "P11_ID39K_NTC100K_337MAH";
 	qcom,batt-id-kohm = <39>;
-	/* 337 is the capacity of the cell, the minimum capacity is 328 mAh because
-	of losing some usable capacity by PCM */
-	qcom,capacity = <328>;
-
+	qcom,capacity = <337>;
 	qcom,max-voltage-uv = <4450000>;
 	qcom,fastchg-current-ma = <400>;
 	/*@5, 0.005V, 4% */
@@ -18,13 +15,13 @@ qcom,qbg-battery-profile-p11-id39-ntc100-337mAh {
 	qcom,battery-impedance = <58701999 117403999>;
 	/* Nominal_Capacity in mAh. 0: fresh cell, 1:aged cell */
 	/* 100% 80% */
-	qcom,battery-capacity = <323 255>;
+	qcom,battery-capacity = <337 255>;
 	/* SOC delta (in percent) dropped from EOC SOC to enable recharge */
 	qcom,recharge-soc-delta =<5>;
 	/* vfloat delta (in mV) dropped from regular vfloat in recharge */
 	qcom,recharge-vflt-delta =<50>;
 	/* termination current (in mA) in recharge */
-	qcom,recharge-iterm-ma = <30>;
+	qcom,recharge-iterm-ma = <20>;
 
 	/* LowTemp HighTemp CharingCurrent (uA) */
 	qcom,jeita-fcc-ranges = <0  100 125000
