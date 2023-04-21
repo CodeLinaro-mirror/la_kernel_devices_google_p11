@@ -75,53 +75,51 @@
 
 				qcom,mdss-dsi-on-command = [
 					15 01 00 00 00 00 02 fe 00 /* Page select */
-					/* Set column start addr */
-					39 01 00 00 00 00 05 2A 00 28 01 B9
-					39 01 00 00 00 00 05 2B 00 00 01 91 /* Set row start addr */
-					39 01 00 00 00 00 05 31 00 29 01 B8 /* Patrial area */
-					/* Vertical patrial area */
-					39 01 00 00 00 00 05 30 00 01 01 90
-					05 01 00 00 00 00 02 12 00 /* Partial display mode on */
-					15 01 00 00 00 00 02 35 00 /* TE on */
+					39 00 00 00 00 00 05 2A 00 28 01 B9 /* Column start addr */
+					39 00 00 00 00 00 05 2B 00 00 01 91 /* Row start addr */
+					39 00 00 00 00 00 05 31 00 29 01 B8 /* V partial area */
+					39 00 00 00 00 00 05 30 00 01 01 90 /* H partial area */
+					05 00 00 00 00 00 01 12    /* Partial display mode on */
+					15 00 00 00 00 00 02 35 00 /* TE on */
 					15 01 00 00 00 00 02 FE 42 /* Enable HBM reg 0x63 */
 					15 01 00 00 00 00 02 04 D2
 					15 01 00 00 00 00 02 FE 20
 					15 01 00 00 00 00 02 4A 80
 					15 01 00 00 00 00 02 FE 00
 					15 01 00 00 00 00 02 63 FF /* Set 1000 nits in HBM */
-					05 01 00 00 64 00 02 11 00 /* Sleep out, wait 100ms */
-					05 01 00 00 00 00 02 29 00 /* Display on */
+					05 00 00 00 64 00 01 11    /* Sleep out, wait 100ms */
+					05 00 00 00 00 00 01 29    /* Display on */
 				];
 				qcom,mdss-dsi-off-command = [
-					05 01 00 00 00 00 02 28 00 /* Display off */
-					05 01 00 00 54 00 02 10 00 /* Sleep in, wait 84ms */
+					05 00 00 00 00 00 01 28    /* Display off */
+					05 00 00 00 54 00 01 10    /* Sleep in, wait 84ms */
 				];
 				qcom,mdss-dsi-on-command-state = "dsi_lp_mode";
 				qcom,mdss-dsi-off-command-state = "dsi_hs_mode";
 				qcom,mdss-dsi-lp1-command-state = "dsi_hs_mode";
 				qcom,mdss-dsi-lp1-command = [
-					15 01 00 00 11 00 02 53 20 /* Disable dimming, wait 17ms */
-					15 01 00 00 00 00 02 fe 00 /* Page select */
-					05 01 00 00 00 00 02 39 00 /* Enter idle */
+					15 00 00 00 11 00 02 53 20 /* Disable dimming, wait 17ms */
+					15 00 00 00 00 00 02 fe 00 /* Page select */
+					05 00 00 00 00 00 01 39    /* Enter idle */
 				];
 				qcom,mdss-dsi-lp2-command-state = "dsi_hs_mode";
 				qcom,mdss-dsi-lp2-command = [
-					15 01 00 00 11 00 02 53 20 /* Disable dimming, wait 17ms */
-					15 01 00 00 00 00 02 fe 00 /* Page select */
-					05 01 00 00 00 00 02 39 00 /* Enter idle */
+					15 00 00 00 11 00 02 53 20 /* Disable dimming, wait 17ms */
+					15 00 00 00 00 00 02 fe 00 /* Page select */
+					05 00 00 00 00 00 01 39    /* Enter idle */
 				];
 				qcom,mdss-dsi-nolp-command = [
-					15 01 00 00 00 00 02 fe 00 /* Page select */
-					05 01 00 00 22 00 02 38 00 /* Exit idle, wait 34ms */
-					15 01 00 00 00 00 02 53 28 /* Enable dimming */
+					15 00 00 00 00 00 02 fe 00 /* Page select */
+					05 00 00 00 22 00 01 38    /* Exit idle, wait 34ms */
+					15 00 00 00 00 00 02 53 28 /* Enable dimming */
 				];
 				qcom,mdss-dsi-hbm-on-command = [
-					15 01 00 00 00 00 02 fe 00 /* Page select */
-					15 01 00 00 00 00 02 66 02 /* Enter HBM */
+					15 00 00 00 00 00 02 fe 00 /* Page select */
+					15 00 00 00 00 00 02 66 02 /* Enter HBM */
 				];
 				qcom,mdss-dsi-hbm-off-command = [
-					15 01 00 00 00 00 02 fe 00 /* Page select */
-					15 01 00 00 00 00 02 66 00 /* Exit HBM */
+					15 00 00 00 00 00 02 fe 00 /* Page select */
+					15 00 00 00 00 00 02 66 00 /* Exit HBM */
 				];
 			};
 		};
