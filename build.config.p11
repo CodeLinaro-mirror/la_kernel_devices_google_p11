@@ -22,6 +22,8 @@ MKDTIMG_DTBOS="
 
 FILES+=""
 
+MODULES_RECOVERY_LIST=private/devices/google/p11/vendor_kernel_boot_recovery_modules.p11
+
 # Concatenate vendor_kernel_boot_modules.sw5100 (platform common) and vendor_kernel_boot_modules.p11 (device specified) into one file
 append_cmd POST_KERNEL_BUILD_CMDS "concat_vendor_kernel_boot_modules"
 function concat_vendor_kernel_boot_modules() {
