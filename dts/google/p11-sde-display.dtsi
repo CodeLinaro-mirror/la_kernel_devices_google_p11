@@ -5,6 +5,7 @@
 
 &dsi_rm690c0_amoled_17_cmd {
 	qcom,ulps-enabled;
+	qcom,suspend-ulps-enabled;
 	qcom,mdss-dsi-t-clk-post = <0x08>;
 	qcom,mdss-dsi-t-clk-pre = <0x0C>;
 	qcom,dsi-select-clocks = "pll_byte_clk0", "pll_dsi_clk0";
