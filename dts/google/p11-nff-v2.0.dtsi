@@ -47,7 +47,7 @@
 	pinctrl-1 = <&sde_dsi_suspend_pv1_0 &sde_te_suspend>;
 };
 
-&monaco_batterydata {
+&sw5100_batterydata {
 	#include "qbg-battery-profile-p11-id56-ntc100-331mAh.dtsi"
 	#include "qbg-battery-profile-p11-id39-ntc100-337mAh.dtsi"
 };
