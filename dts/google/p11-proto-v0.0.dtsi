@@ -10,7 +10,6 @@
 #include "p11-touch.dtsi"
 #include "eos-nfc-v2.dtsi"
 #include "../google-dts-base/sw5100-mcu.dtsi"
-#include "eos-uwb-v2.dtsi"
 #include "p11-haptics.dtsi"
 
 &pm5100_gpios {
