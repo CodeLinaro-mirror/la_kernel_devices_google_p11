@@ -8,8 +8,7 @@
 	 */
 
 	dsi_rm690c0_amoled_17_cmd: qcom,mdss_dsi_rm690c0_amoled_17_cmd {
-		qcom,mdss-dsi-panel-name =
-			"BOE RM690C0 amoled cmd mode";
+		qcom,mdss-dsi-panel-name = "P11-BOE-RM690C0";
 		qcom,mdss-dsi-panel-type = "dsi_cmd_mode";
 		qcom,mdss-dsi-panel-physical-type = "oled";
 		qcom,mdss-dsi-virtual-channel-id = <0>;
