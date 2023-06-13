@@ -72,3 +72,8 @@
 		};
 	};
 };
+
+&pm5100_charger {
+	/* SDP 500mA mode for float chargers */
+	qcom,float-option = <2>;
+};

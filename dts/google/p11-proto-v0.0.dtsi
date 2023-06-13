@@ -65,3 +65,8 @@
 	pinctrl-0 = <&sde_dsi_pv0_0 &sde_te_active>;
 	pinctrl-1 = <&sde_dsi_pv0_0 &sde_te_suspend>;
 };
+
+&pm5100_charger {
+	/* SDP 500mA mode for float chargers */
+	qcom,float-option = <2>;
+};
