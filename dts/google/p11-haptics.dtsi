@@ -21,106 +21,101 @@
 	status = "okay";
 
 	effect_0 {
+		/* CLICK */
 		qcom,wf-vmax-mv = <2828>;
+		qcom,wf-pattern-data =  <0x0df  S_PERIOD_T_LRA  0>,
+					<0x0df  S_PERIOD_T_LRA_DIV_2  0>,
+					<0x120  S_PERIOD_T_LRA_DIV_2  0>,
+					<0x120  S_PERIOD_T_LRA  0>;
 		qcom,wf-pattern-period-us = <5000>;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 
 	effect_1 {
 		/* DOUBLE_CLICK */
-		qcom,effect-id = <1>;
 		qcom,wf-vmax-mv = <2828>;
-		qcom,wf-pattern-data =  <0x07f  S_PERIOD_T_LRA_X_4  0>,
-					<0x0ef  S_PERIOD_T_LRA_X_4  0>,
-					<0x1ef  S_PERIOD_T_LRA_X_4  0>,
-					<0x00f  S_PERIOD_T_LRA_X_8  0>,
-					<0x00f  S_PERIOD_T_LRA_X_8  0>,
-					<0x07f  S_PERIOD_T_LRA_X_4  0>,
-					<0x0ef  S_PERIOD_T_LRA_X_4  0>,
-					<0x1ef  S_PERIOD_T_LRA_X_4  0>;
+		qcom,wf-pattern-data =  <0x0ff  S_PERIOD_T_LRA_X_2  0>,
+					<0x100  S_PERIOD_T_LRA_X_2  0>,
+					<0x000  S_PERIOD_T_LRA_X_8  0>,
+					<0x000  S_PERIOD_T_LRA_X_8  0>,
+					<0x000  S_PERIOD_T_LRA_X_8  0>,
+					<0x0ff  S_PERIOD_T_LRA_X_2  0>,
+					<0x100  S_PERIOD_T_LRA_X_2  0>;
 		qcom,wf-pattern-period-us = <5000>;
-		qcom,wf-brake-pattern = /bits/ 8 <0x0 0x0 0x0>;
-		qcom,wf-auto-res-disable;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 
 	effect_2 {
 		/* TICK */
-		qcom,effect-id = <2>;
 		qcom,wf-vmax-mv = <2828>;
-		qcom,wf-pattern-data =  <0x01f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x03f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x05f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x07f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x17f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x15f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x13f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x11f  S_PERIOD_T_LRA_DIV_4  0>;
+		qcom,wf-pattern-data =  <0x0bf  S_PERIOD_T_LRA  0>,
+					<0x140  S_PERIOD_T_LRA  0>;
 		qcom,wf-pattern-period-us = <5000>;
-		qcom,wf-brake-pattern = /bits/ 8 <0x0 0x0 0x0>;
-		qcom,wf-auto-res-disable;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 
 	effect_3 {
 		qcom,wf-vmax-mv = <2828>;
 		qcom,wf-pattern-period-us = <5000>;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 
 	effect_4 {
 		qcom,wf-vmax-mv = <2828>;
 		qcom,wf-pattern-period-us = <5000>;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 
 	effect_5 {
 		/* HEAVY CLICK */
-		qcom,effect-id = <5>;
 		qcom,wf-vmax-mv = <2828>;
-		qcom,wf-pattern-data =  <0x02f  S_PERIOD_T_LRA_X_2  0>,
-					<0x06f  S_PERIOD_T_LRA_X_2  0>,
-					<0x0af  S_PERIOD_T_LRA_X_2  0>,
-					<0x0ef  S_PERIOD_T_LRA_X_2  0>,
-					<0x1ef  S_PERIOD_T_LRA_X_2  0>,
-					<0x1af  S_PERIOD_T_LRA_X_2  0>,
-					<0x16f  S_PERIOD_T_LRA_X_2  0>,
-					<0x12f  S_PERIOD_T_LRA_X_2  0>;
+		qcom,wf-pattern-data =  <0x0ff  S_PERIOD_T_LRA  0>,
+					<0x0ff  S_PERIOD_T_LRA_DIV_2  0>,
+					<0x100  S_PERIOD_T_LRA_DIV_2  0>,
+					<0x100  S_PERIOD_T_LRA  0>;
 		qcom,wf-pattern-period-us = <5000>;
-		qcom,wf-brake-pattern = /bits/ 8 <0x0 0x0 0x0>;
-		qcom,wf-auto-res-disable;
-	};
-
-	primitive_0 {
-		qcom,wf-vmax-mv = <2828>;
-		qcom,wf-pattern-period-us = <5000>;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 
 	primitive_1 {
 		/* CLICK */
-		qcom,primitive-id = <1>;
 		qcom,wf-vmax-mv = <2828>;
-		qcom,wf-pattern-data =  <0x01f  S_PERIOD_T_LRA  0>,
-					<0x03f  S_PERIOD_T_LRA  0>,
-					<0x05f  S_PERIOD_T_LRA  0>,
-					<0x07f  S_PERIOD_T_LRA  0>,
-					<0x17f  S_PERIOD_T_LRA  0>,
-					<0x15f  S_PERIOD_T_LRA  0>,
-					<0x13f  S_PERIOD_T_LRA  0>,
-					<0x11f  S_PERIOD_T_LRA  0>;
+		qcom,wf-pattern-data =  <0x0df  S_PERIOD_T_LRA  0>,
+					<0x0df  S_PERIOD_T_LRA_DIV_2  0>,
+					<0x120  S_PERIOD_T_LRA_DIV_2  0>,
+					<0x120  S_PERIOD_T_LRA  0>;
 		qcom,wf-pattern-period-us = <5000>;
-		qcom,wf-brake-pattern = /bits/ 8 <0x0 0x0 0x0>;
-		qcom,wf-auto-res-disable;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 
 	primitive_2 {
+		/* THUD */
 		qcom,wf-vmax-mv = <2828>;
+		qcom,wf-pattern-data =  <0x0ff  S_PERIOD_T_LRA_X_2  0>,
+					<0x0ff  S_PERIOD_T_LRA_DIV_2  0>,
+					<0x100  S_PERIOD_T_LRA_DIV_2  0>,
+					<0x100  S_PERIOD_T_LRA_X_2  0>;
 		qcom,wf-pattern-period-us = <5000>;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 
 	primitive_3 {
+		/* SPIN */
 		qcom,wf-vmax-mv = <2828>;
+		qcom,wf-pattern-data =  <0x0ff  S_PERIOD_T_LRA_X_8  0>,
+					<0x100  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x0ff  S_PERIOD_T_LRA_X_8  0>,
+					<0x100  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x0ff  S_PERIOD_T_LRA_X_8  0>,
+					<0x100  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x0ff  S_PERIOD_T_LRA_X_8  0>,
+					<0x100  S_PERIOD_T_LRA_DIV_4  0>;
 		qcom,wf-pattern-period-us = <5000>;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 
 	primitive_4 {
 		/* QUICK_RISE */
-		qcom,primitive-id = <4>;
 		qcom,wf-vmax-mv = <2828>;
 		qcom,wf-pattern-data =  <0x03f  S_PERIOD_T_LRA_X_4  0>,
 					<0x1c0  S_PERIOD_T_LRA_DIV_4  0>,
@@ -131,30 +126,26 @@
 					<0x0ff  S_PERIOD_T_LRA_X_4  0>,
 					<0x100  S_PERIOD_T_LRA_DIV_4  0>;
 		qcom,wf-pattern-period-us = <5000>;
-		qcom,wf-brake-pattern = /bits/ 8 <0x0 0x0 0x0>;
-		qcom,wf-auto-res-disable;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 
 	primitive_5 {
 		/* SLOW_RISE */
-		qcom,primitive-id = <5>;
 		qcom,wf-vmax-mv = <2828>;
 		qcom,wf-pattern-data =  <0x03f  S_PERIOD_T_LRA_X_8  0>,
-					<0x1c0  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x1c0  S_PERIOD_T_LRA_DIV_2  0>,
 					<0x07f  S_PERIOD_T_LRA_X_8  0>,
-					<0x180  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x180  S_PERIOD_T_LRA_DIV_2  0>,
 					<0x0bf  S_PERIOD_T_LRA_X_8  0>,
-					<0x140  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x140  S_PERIOD_T_LRA_DIV_2  0>,
 					<0x0ff  S_PERIOD_T_LRA_X_8  0>,
-					<0x100  S_PERIOD_T_LRA_DIV_4  0>;
+					<0x100  S_PERIOD_T_LRA_DIV_2  0>;
 		qcom,wf-pattern-period-us = <5000>;
-		qcom,wf-brake-pattern = /bits/ 8 <0x0 0x0 0x0>;
-		qcom,wf-auto-res-disable;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 
 	primitive_6 {
 		/* QUICK_FALL */
-		qcom,primitive-id = <6>;
 		qcom,wf-vmax-mv = <2828>;
 		qcom,wf-pattern-data =  <0x0ff  S_PERIOD_T_LRA_X_4  0>,
 					<0x100  S_PERIOD_T_LRA_DIV_4  0>,
@@ -165,25 +156,25 @@
 					<0x03f  S_PERIOD_T_LRA_X_4  0>,
 					<0x1c0  S_PERIOD_T_LRA_DIV_4  0>;
 		qcom,wf-pattern-period-us = <5000>;
-		qcom,wf-brake-pattern = /bits/ 8 <0x0 0x0 0x0>;
-		qcom,wf-auto-res-disable;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 
 	primitive_7 {
 		/* Light TICK */
-		qcom,effect-id = <7>;
 		qcom,wf-vmax-mv = <2828>;
-		qcom,wf-pattern-data =  <0x01f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x03f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x05f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x07f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x17f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x15f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x13f  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x11f  S_PERIOD_T_LRA_DIV_4  0>;
+		qcom,wf-pattern-data =  <0x0bf  S_PERIOD_T_LRA  0>,
+					<0x140  S_PERIOD_T_LRA  0>;
 		qcom,wf-pattern-period-us = <5000>;
-		qcom,wf-brake-pattern = /bits/ 8 <0x0 0x0 0x0>;
-		qcom,wf-auto-res-disable;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
+	};
+
+	primitive_8 {
+		/* LOW_TICK */
+		qcom,wf-vmax-mv = <2828>;
+		qcom,wf-pattern-data =  <0x09f  S_PERIOD_T_LRA  0>,
+					<0x160  S_PERIOD_T_LRA  0>;
+		qcom,wf-pattern-period-us = <5000>;
+		qcom,wf-brake-mode = <BRAKE_AUTO>;
 	};
 };
 
