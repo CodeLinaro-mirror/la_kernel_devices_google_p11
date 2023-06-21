@@ -93,6 +93,7 @@
 				qcom,mdss-dsi-off-command = [
 					05 00 00 00 00 00 01 28    /* Display off */
 					05 00 00 00 54 00 01 10    /* Sleep in, wait 84ms */
+					15 00 00 00 00 00 02 4f 01 /* Deep sleep */
 				];
 				qcom,mdss-dsi-on-command-state = "dsi_lp_mode";
 				qcom,mdss-dsi-off-command-state = "dsi_hs_mode";
