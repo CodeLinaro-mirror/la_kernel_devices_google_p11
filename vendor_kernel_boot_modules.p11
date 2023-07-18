@@ -2,6 +2,8 @@
 # p11 specific modules loaded during first stage init from vendor_kernel_boot
 # (platform common modules are from vendor_kernel_boot_modules.sw5100)
 #
+msm_drm.ko
+panel_event_notifier.ko
 qseecom_dlkm.ko
 qseecom_proxy.ko
 smcinvoke_dlkm.ko

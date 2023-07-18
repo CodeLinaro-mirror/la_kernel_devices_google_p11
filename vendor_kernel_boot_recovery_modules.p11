@@ -14,8 +14,6 @@ qcom_ipc_logging.ko
 qcom-vadc-common.ko
 qcom-spmi-adc5-gen3.ko
 pinctrl-spmi-gpio.ko
-panel_event_notifier.ko
-msm_drm.ko
 qpnp-power-on.ko
 logbuffer.ko
 sw5100_bms.ko
