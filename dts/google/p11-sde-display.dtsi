@@ -31,3 +31,7 @@
 		};
 	};
 };
+
+&mdss_dsi_phy0 {
+	qcom,dsi-phy-vreg-ctrl = <0x51>;
+};
