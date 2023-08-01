@@ -51,6 +51,8 @@ private/google-modules/soc/msm/wlan_mac
 private/google-modules/sound/mcu_mic_codec
 private/google-modules/nfc/nxp/snxxx
 private/google-modules/touch/parade_touch/tma525c
+private/msm-google-modules/wlan/platform
+private/msm-google-modules/wlan/qcacld-3.0
 "
 
 if false; then
