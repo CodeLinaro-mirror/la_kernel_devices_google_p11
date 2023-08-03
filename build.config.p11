@@ -45,6 +45,7 @@ EXT_MODULES+="
 private/google-modules/bms/misc
 private/msm-google/drivers/power/supply/qcom
 private/google-modules/bms
+private/google-modules/soc/msm/bldr_log
 private/google-modules/modem/modemsmem
 private/google-modules/nanohub
 private/google-modules/soc/msm/wlan_mac
