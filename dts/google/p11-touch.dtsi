@@ -114,7 +114,7 @@
 			 */
 			parade,flags = <0x34>;
 			/* PT_CORE_EWG_TAP_TAP */
-			parade,easy_wakeup_gesture = <1>;
+			parade,easy_wakeup_gesture = <0x7E>;
 			/* 0:AUTO 1:PIP1_ONLY 2:PIP2_CAPABLE*/
 			parade,config_dut_generation = <1>;
 			/* 0:False 1:True*/
