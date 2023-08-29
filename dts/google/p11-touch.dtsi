@@ -131,7 +131,7 @@
 
 			parade,mt {
 				parade,name = "pt_mt";
-				parade,inp_dev_name = "pt_mt";
+				parade,inp_dev_name = "ParadeTouchScreen";
 				/*
 				 * PT_MT_FLAG_NONE = 0x00
 				 * PT_MT_FLAG_FLIP = 0x08
