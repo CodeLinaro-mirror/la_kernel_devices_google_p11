@@ -7,3 +7,7 @@ panel_event_notifier.ko
 qseecom_dlkm.ko
 qseecom_proxy.ko
 smcinvoke_dlkm.ko
+gpucc-monaco.ko
+sched-walt.ko
+msm_performance.ko
+msm_kgsl.ko
