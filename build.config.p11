@@ -20,6 +20,10 @@ MKDTIMG_DTBOS="
 ../devices/google/p11/dts/google/*.dtbo
 "
 
+DTC_INCLUDE+="
+${ROOT_DIR}/private/devices/google/p11/include
+"
+
 FILES+=""
 
 MODULES_RECOVERY_LIST=private/devices/google/p11/vendor_kernel_boot_recovery_modules.p11
