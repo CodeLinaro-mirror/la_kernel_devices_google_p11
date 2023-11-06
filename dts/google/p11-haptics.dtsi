@@ -17,6 +17,8 @@
 	nvmem-names = "hap_cfg_sdam";
 	nvmem = <&pm5100_sdam_23>;
 	qcom,vmax-mv = <2828>; // ~Vrms = 2V for LRA
+	qcom,hpwr-supply = <&pm5100a_bob>;
+	qcom,hpwr-voltage-mv = <3328>; // 3328 - 500mA (Headroom) = 2828 mV = 2Vrms
 	qcom,lra-period-us = <5000>;
 	status = "okay";
 
