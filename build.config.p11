@@ -46,6 +46,7 @@ function concat_vendor_dlkm_blocklist() {
 }
 
 EXT_MODULES+="
+private/msm-google-modules/bt
 private/msm-google-modules/wlan/platform
 private/msm-google-modules/wlan/qcacld-3.0
 private/google-modules/bms/misc
