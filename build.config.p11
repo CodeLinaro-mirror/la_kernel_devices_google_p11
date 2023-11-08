@@ -55,6 +55,7 @@ private/google-modules/bms
 private/google-modules/soc/msm/bldr_log
 private/google-modules/modem/modemsmem
 private/google-modules/nanohub
+private/msm-google-modules/display
 private/google-modules/soc/msm/wlan_mac
 private/google-modules/sound/mcu_mic_codec
 private/google-modules/nfc/nxp/snxxx
