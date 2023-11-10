@@ -1,6 +1,7 @@
 #
 # p11 specific modules loaded during first stage init from vendor_kernel_boot
-# (platform common modules are from vendor_kernel_boot_modules.sw5100)
+# (This list is concatenated with the platform common vendor_kernel_boot modules
+# lists from private/google-modules/soc/msm).
 #
 msm_drm.ko
 panel_event_notifier.ko
