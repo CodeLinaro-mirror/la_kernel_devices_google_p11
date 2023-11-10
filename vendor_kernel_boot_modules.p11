@@ -3,13 +3,3 @@
 # (This list is concatenated with the platform common vendor_kernel_boot modules
 # lists from private/google-modules/soc/msm).
 #
-msm_drm.ko
-panel_event_notifier.ko
-nanohub.ko
-qseecom_dlkm.ko
-qseecom_proxy.ko
-smcinvoke_dlkm.ko
-gpucc-monaco.ko
-sched-walt.ko
-msm_performance.ko
-msm_kgsl.ko

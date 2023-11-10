@@ -24,7 +24,8 @@ ${ROOT_DIR}/private/devices/google/p11/include
 
 FILES+=""
 
-MODULES_RECOVERY_LIST=private/devices/google/p11/vendor_kernel_boot_recovery_modules.p11
+# Concatenated with common platform vendor_kernel_boot_recovery modules.
+DEVICE_MODULES_RECOVERY_LIST=private/devices/google/p11/vendor_kernel_boot_recovery_modules.p11
 
 # Concatenated with common platform vendor_kernel_boot modules.
 DEVICE_MODULES_LIST=private/devices/google/p11/vendor_kernel_boot_modules.p11
