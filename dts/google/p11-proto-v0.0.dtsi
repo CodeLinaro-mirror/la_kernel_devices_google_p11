@@ -72,9 +72,6 @@
 
 	/* Always charge on SDP by ignoring ICL requests from USB stack */
 	google,sdp-icl-req-ignored;
-
-	/* Boost by 400mV (2 pulses) on HVDCP chargers */
-	google,hvdcp-num-pulse-max = <2>;
 };
 
 &pm5100_qbg {
