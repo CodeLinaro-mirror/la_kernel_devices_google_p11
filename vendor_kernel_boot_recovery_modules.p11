@@ -1,28 +1,10 @@
 #
 # p11 specific modules loaded during first stage init when
 # booting into recovery from vendor_kernel_boot
-# (platform common modules are from vendor_kernel_boot_modules.sw5100)
+# (This list is concatenated with the platform common vendor_kernel_boot modules
+# lists from private/google-modules/soc/msm, as well as the list of platform
+# common modules needed for recovery in private/google-modules/soc/msm).
 #
-eud.ko
-dwc3-msm.ko
-phy-generic.ko
-phy-msm-snps-hs.ko
-google-extcon-usb-shim.ko
-qpnp-smblite-main.ko
-qti-qbg-main.ko
-gvotable.ko
-qcom_ipc_logging.ko
-qcom-vadc-common.ko
-qcom-spmi-adc5-gen3.ko
-pinctrl-spmi-gpio.ko
-qpnp-power-on.ko
-logbuffer.ko
-sw5100_bms.ko
-google-battery.ko
-google-bms.ko
-google-charger.ko
-msm_gpi.ko
-i2c-msm-geni.ko
 pt.ko
 pt_i2c.ko
 pt_loader.ko

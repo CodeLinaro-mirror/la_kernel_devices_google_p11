@@ -1,11 +1,9 @@
 KERNEL_DIR=private/msm-google
-DEVICE_MODULES_DIR=private/google-modules/soc/msm
-# Compute the path of this project relative to KERNEL_DIR
-DEVICE_MODULES_REL_DIR=$(rel_path ${DEVICE_MODULES_DIR} ${KERNEL_DIR})
+SOC_MODULES_DIR=private/google-modules/soc/msm
 
 GKI_FRAGMENT_DEFCONFIG=${ROOT_DIR}/private/devices/google/p11/p11_gki.fragment
 
-. ${ROOT_DIR}/${DEVICE_MODULES_DIR}/build.config.sw5100
+. ${ROOT_DIR}/${SOC_MODULES_DIR}/build.config.sw5100
 
 MAKE_GOALS+="
 modules
@@ -26,24 +24,14 @@ ${ROOT_DIR}/private/devices/google/p11/include
 
 FILES+=""
 
-MODULES_RECOVERY_LIST=private/devices/google/p11/vendor_kernel_boot_recovery_modules.p11
+# Concatenated with common platform vendor_kernel_boot_recovery modules.
+DEVICE_MODULES_RECOVERY_LIST=private/devices/google/p11/vendor_kernel_boot_recovery_modules.p11
 
-# Concatenate vendor_kernel_boot_modules.sw5100 (platform common) and vendor_kernel_boot_modules.p11 (device specified) into one file
-append_cmd POST_KERNEL_BUILD_CMDS "concat_vendor_kernel_boot_modules"
-function concat_vendor_kernel_boot_modules() {
-  cat ${DEVICE_MODULES_DIR}/vendor_kernel_boot_modules.sw5100 \
-    private/devices/google/p11/vendor_kernel_boot_modules.p11 > \
-    ${OUT_DIR}/vendor_kernel_boot_modules.concat
-  MODULES_LIST=${OUT_DIR}/vendor_kernel_boot_modules.concat
-}
+# Concatenated with common platform vendor_kernel_boot modules.
+DEVICE_MODULES_LIST=private/devices/google/p11/vendor_kernel_boot_modules.p11
 
-append_cmd POST_KERNEL_BUILD_CMDS "concat_vendor_dlkm_blocklist"
-function concat_vendor_dlkm_blocklist() {
-  cat ${DEVICE_MODULES_DIR}/vendor_dlkm.blocklist.sw5100 \
-    private/devices/google/p11/vendor_dlkm.blocklist.p11 > \
-    ${OUT_DIR}/vendor_dlkm_blocklist.concat
-  VENDOR_DLKM_MODULES_BLOCKLIST=${OUT_DIR}/vendor_dlkm_blocklist.concat
-}
+# Concatenated with common platform vendor_dlkm blocklist.
+DEVICE_VENDOR_DLKM_BLOCKLIST=private/devices/google/p11/vendor_dlkm.blocklist.p11
 
 EXT_MODULES+="
 private/msm-google-modules/bt
