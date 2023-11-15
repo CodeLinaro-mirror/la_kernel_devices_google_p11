@@ -8,7 +8,7 @@
 #include "../google-dts-base/sw5100-nanohub.dtsi"
 #include "p11-sde-display.dtsi"
 #include "p11-touch.dtsi"
-#include "eos-nfc-v2.dtsi"
+#include "p11-nfc.dtsi"
 #include "../google-dts-base/sw5100-mcu.dtsi"
 #include "p11-haptics.dtsi"
 
