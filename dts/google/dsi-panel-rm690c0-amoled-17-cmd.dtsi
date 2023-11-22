@@ -92,6 +92,7 @@
 					05 00 00 00 00 00 01 29    /* Display on */
 				];
 				qcom,mdss-dsi-off-command = [
+					15 00 00 00 00 00 02 fe 00 /* Page select */
 					05 00 00 00 00 00 01 28    /* Display off */
 					05 00 00 00 54 00 01 10    /* Sleep in, wait 84ms */
 					15 00 00 00 00 00 02 4f 01 /* Deep sleep */
@@ -100,37 +101,31 @@
 				qcom,mdss-dsi-off-command-state = "dsi_hs_mode";
 				qcom,mdss-dsi-lp1-command-state = "dsi_hs_mode";
 				qcom,mdss-dsi-lp1-command = [
+					/* wait 267ms in total to ensure 16 dimming steps complete */
+					15 00 00 00 ff 00 02 fe 00 /* Page select, wait 255ms */
+					05 00 00 00 0c 00 01 00    /* No operation, wait 12ms */
 					15 00 00 00 11 00 02 53 20 /* Disable dimming, wait 17ms */
-					15 00 00 00 00 00 02 fe 00 /* Page select */
-					05 00 00 00 00 00 01 39    /* Enter idle */
+					05 00 00 00 11 00 01 39    /* Enter idle, wait 17ms */
 					15 00 00 00 00 00 02 53 28 /* Enable dimming */
 					15 00 00 00 00 00 02 fe 42
 					15 00 00 00 00 00 02 10 10 /* Enable AOD dbv hw dimming */
-					15 00 00 00 00 00 02 12 04 /* set 32 dimming steps */
-					15 00 00 00 00 00 02 11 00 /* Set 1 frames per dimming step */
-					15 00 00 00 00 00 02 fe 00 /* Page select */
 				];
 				qcom,mdss-dsi-lp2-command-state = "dsi_hs_mode";
 				qcom,mdss-dsi-lp2-command = [
+					/* wait 267ms in total to ensure 16 dimming steps complete */
+					15 00 00 00 ff 00 02 fe 00 /* Page select, wait 255ms */
+					05 00 00 00 0c 00 01 00    /* No operation, wait 12ms */
 					15 00 00 00 11 00 02 53 20 /* Disable dimming, wait 17ms */
-					15 00 00 00 00 00 02 fe 00 /* Page select */
-					05 00 00 00 00 00 01 39    /* Enter idle */
+					05 00 00 00 11 00 01 39    /* Enter idle, wait 17ms */
 					15 00 00 00 00 00 02 53 28 /* Enable dimming */
 					15 00 00 00 00 00 02 fe 42
 					15 00 00 00 00 00 02 10 10 /* Enable AOD dbv hw dimming */
-					15 00 00 00 00 00 02 12 04 /* set 32 dimming steps */
-					15 00 00 00 00 00 02 11 00 /* Set 1 frames per dimming step */
-					15 00 00 00 00 00 02 fe 00 /* Page select */
 				];
 				qcom,mdss-dsi-nolp-command = [
 					15 00 00 00 00 00 02 fe 00 /* Page select */
 					15 00 00 00 11 00 02 53 20 /* Disable dimming, wait 17ms */
 					05 00 00 00 22 00 01 38    /* Exit idle, wait 34ms */
 					15 00 00 00 00 00 02 53 28 /* Enable dimming */
-					15 00 00 00 00 00 02 fe 42 /* Page select */
-					15 00 00 00 00 00 02 12 03 /* set 16 dimming steps */
-					15 00 00 00 00 00 02 11 00 /* Set 1 frame per dimming step */
-					15 00 00 00 00 00 02 fe 00 /* Page select */
 				];
 				qcom,mdss-dsi-hbm-on-command = [
 					15 00 00 00 00 00 02 fe 00 /* Page select */
