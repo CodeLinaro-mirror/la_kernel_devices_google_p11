@@ -59,6 +59,7 @@ private/google-modules/soc/msm/wlan_mac
 private/google-modules/sound/mcu_mic_codec
 private/google-modules/nfc/nxp/snxxx
 private/google-modules/touch/parade_touch/tma525c
+private/google-modules/soc/msm/drivers/power/supply/google
 "
 
 if false; then
