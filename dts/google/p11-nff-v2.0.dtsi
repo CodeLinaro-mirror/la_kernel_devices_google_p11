@@ -92,3 +92,7 @@
 &extcon_usb_shim {
 	usb-gate-supported;
 };
+
+&google_hvdcp {
+	status = "okay";
+};
