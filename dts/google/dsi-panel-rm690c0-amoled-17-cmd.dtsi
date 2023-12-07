@@ -43,10 +43,15 @@
 
 		qcom,mdss-dsi-bl-pmic-control-type = "bl_ctrl_dcs";
 		qcom,mdss-dsi-bl-min-level = <1>;
-		qcom,mdss-dsi-bl-max-level = <255>;
+		qcom,mdss-dsi-bl-max-level = <256>; /* NBM 0-255, HBM 256*/
+		qcom,mdss-brightness-max-level = <256>;
+		qcom,mdss-brightness-default-level = <204>;
+		qcom,mdss-dsi-bl-hbm-min-level = <255>;
+		qcom,mdss-dsi-bl-hbm-max-level = <255>;
 
 		qcom,dsi-bl-aod-dbv-reg = <0x69>;
 		qcom,dsi-bl-inter-dbv-reg = <0x51>;
+		qcom,dsi-bl-hbm-dbv-reg = <0x63>;
 		qcom,dsi-bl-step-list = <
 			0 5 9 14 19 23 28 33 37 40 44 49 52
 			57 62 68 72 75 79 82 84 88 92 95 101 105
