@@ -109,6 +109,7 @@
 					15 00 00 00 00 00 02 53 28 /* Enable dimming */
 					15 00 00 00 00 00 02 fe 42
 					15 00 00 00 00 00 02 10 10 /* Enable AOD dbv hw dimming */
+					15 00 00 00 00 00 02 fe 00 /* Page select */
 				];
 				qcom,mdss-dsi-lp2-command-state = "dsi_hs_mode";
 				qcom,mdss-dsi-lp2-command = [
@@ -120,6 +121,7 @@
 					15 00 00 00 00 00 02 53 28 /* Enable dimming */
 					15 00 00 00 00 00 02 fe 42
 					15 00 00 00 00 00 02 10 10 /* Enable AOD dbv hw dimming */
+					15 00 00 00 00 00 02 fe 00 /* Page select */
 				];
 				qcom,mdss-dsi-nolp-command = [
 					15 00 00 00 00 00 02 fe 00 /* Page select */
