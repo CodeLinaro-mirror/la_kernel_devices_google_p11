@@ -1,2 +1,7 @@
+audio-devicetree
 bt-devicetree
+display-devicetree
 google-dts-base
+graphics-devicetree
+video-devicetree
+wlan-devicetree
