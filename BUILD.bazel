@@ -1,0 +1,56 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
+
+load(
+    "//private/google-modules/soc/msm:pixel_watch_utils.bzl",
+    "define_sw5100_pixel_watch",
+)
+
+filegroup(
+    name = "p11.dt-bindings",
+    srcs = glob([
+        "include/**",
+    ]),
+    visibility = [
+        "//private/devices/google/p11/dts:__pkg__",
+    ],
+)
+
+P11_EXTERNAL_MODULES = [
+    "//private/msm-google-modules/bt:monaco_gki_modules",
+    "//private/msm-google-modules/wlan/platform:monaco_gki_modules",
+    "//private/msm-google-modules/wlan/qcacld-3.0:monaco_gki_qca_cld_wlan",
+    "//private/google-modules/soc/msm/bldr_log",
+    "//private/google-modules/soc/msm/wlan_mac",
+    "//private/google-modules/touch/parade_touch/tma525c",
+]
+
+P11_GKI_MODULES = [
+]
+
+P11_DTBS = [
+    "google-dts-base/sw5100.dtb",
+]
+
+P11_OVERLAYS = [
+    "google/p11-nff-v1.1-overlay.dtbo",
+    "google/p11-nff-v2.0-overlay.dtbo",
+    "google/p11-proto-v1.0-overlay.dtbo",
+    "google/p11-proto-v0.0-overlay.dtbo",
+    "google/p11-evt-v1.0-overlay.dtbo",
+    "google/p11-dvt-v1.0-overlay.dtbo",
+]
+
+define_sw5100_pixel_watch(
+    name = "p11",
+    device_build_config = "build.config.p11_bazel",
+    device_defconfig_fragment = "p11_gki.fragment",
+    device_external_modules = P11_EXTERNAL_MODULES,
+    device_gki_modules = P11_GKI_MODULES,
+    device_tree_sources = "//private/devices/google/p11/dts:p11_dt_sources",
+    device_vendor_dlkm_blocklist = "vendor_dlkm.blocklist.p11",
+    device_vendor_kernel_boot_modules = "vendor_kernel_boot_modules.p11",
+    device_vendor_kernel_boot_recovery_modules = "vendor_kernel_boot_recovery_modules.p11",
+    dtb_overlays = P11_OVERLAYS,
+    dtbs = P11_DTBS,
+    dtstree_target = "//private/devices/google/p11/dts:p11.dt",
+)

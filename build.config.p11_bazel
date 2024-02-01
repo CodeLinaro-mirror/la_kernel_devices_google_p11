@@ -1,0 +1,1 @@
+DTC_INCLUDE="${DTC_INCLUDE} ${ROOT_DIR}/private/devices/google/p11/include"
