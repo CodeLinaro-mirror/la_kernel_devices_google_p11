@@ -115,6 +115,7 @@
 					15 00 00 00 00 00 02 fe 42
 					15 00 00 00 00 00 02 10 10 /* Enable AOD dbv hw dimming */
 					15 00 00 00 00 00 02 fe 00 /* Page select */
+					39 00 00 00 00 00 05 2A 00 28 01 B9 /* Column start addr */
 				];
 				qcom,mdss-dsi-lp2-command-state = "dsi_hs_mode";
 				qcom,mdss-dsi-lp2-command = [
@@ -133,6 +134,7 @@
 					15 00 00 00 11 00 02 53 20 /* Disable dimming, wait 17ms */
 					05 00 00 00 22 00 01 38    /* Exit idle, wait 34ms */
 					15 00 00 00 00 00 02 53 28 /* Enable dimming */
+					39 00 00 00 00 00 05 2A 00 28 01 B9 /* Column start addr */
 				];
 				qcom,mdss-dsi-hbm-on-command = [
 					15 00 00 00 00 00 02 fe 00 /* Page select */
