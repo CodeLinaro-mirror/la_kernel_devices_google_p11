@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: GPL-2.0
 
 #include "../google-dts-base/sw5100-rt595.dtsi"
+#include "../bt-devicetree/monaco-bt-standalone.dtsi"
+#include "../wlan-devicetree/monaco-standalone-cnss.dtsi"
 #include "../google-dts-base/sw5100-modem.dtsi"
 #include "../google-dts-base/sw5100-common-memory.dtsi"
 #include "../vendor/qcom/monaco-haptics-fifo-data.dtsi"
