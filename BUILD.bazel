@@ -22,7 +22,6 @@ P11_EXTERNAL_MODULES = [
     "//private/google-modules/soc/msm/bldr_log",
     "//private/google-modules/soc/msm/wlan_mac",
     "//private/google-modules/touch/parade_touch/tma525c",
-    "//private/google-modules/soc/msm/drivers/power/supply/google",
 ]
 
 P11_GKI_MODULES = [
