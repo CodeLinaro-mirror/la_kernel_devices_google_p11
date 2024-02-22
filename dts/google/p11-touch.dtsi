@@ -139,7 +139,7 @@
 				 * PT_MT_FLAG_INV_Y = 0x20
 				 * PT_MT_FLAG_VKEYS = 0x40
 				 */
-				parade,flags = <0x00>; /* PT_MT_FLAG_NONE */
+				parade,flags = <0x28>; /* rotate 90 degree */
 			};
 		};
 	};
