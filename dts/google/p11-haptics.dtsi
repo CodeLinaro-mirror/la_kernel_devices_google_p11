@@ -93,10 +93,8 @@
 	primitive_2 {
 		/* THUD */
 		qcom,wf-vmax-mv = <2828>;
-		qcom,wf-pattern-data =  <0x0ff  S_PERIOD_T_LRA_X_2  0>,
-					<0x0ff  S_PERIOD_T_LRA_DIV_2  0>,
-					<0x100  S_PERIOD_T_LRA_DIV_2  0>,
-					<0x100  S_PERIOD_T_LRA_X_2  0>;
+		qcom,wf-pattern-data =  <0x0ff  S_PERIOD_T_LRA_X_4  0>,
+					<0x100  S_PERIOD_T_LRA_DIV_2  0>;
 		qcom,wf-pattern-period-us = <5000>;
 		qcom,wf-brake-disable;
 	};
@@ -119,14 +117,14 @@
 	primitive_4 {
 		/* QUICK_RISE */
 		qcom,wf-vmax-mv = <2828>;
-		qcom,wf-pattern-data =  <0x03f  S_PERIOD_T_LRA_X_4  0>,
-					<0x1c0  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x07f  S_PERIOD_T_LRA_X_4  0>,
-					<0x180  S_PERIOD_T_LRA_DIV_4  0>,
+		qcom,wf-pattern-data =  <0x09f  S_PERIOD_T_LRA_X_4  0>,
+					<0x160  S_PERIOD_T_LRA_DIV_2  0>,
 					<0x0bf  S_PERIOD_T_LRA_X_4  0>,
-					<0x140  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x140  S_PERIOD_T_LRA_DIV_2  0>,
+					<0x0df  S_PERIOD_T_LRA_X_4  0>,
+					<0x120  S_PERIOD_T_LRA_DIV_2  0>,
 					<0x0ff  S_PERIOD_T_LRA_X_4  0>,
-					<0x100  S_PERIOD_T_LRA_DIV_4  0>;
+					<0x100  S_PERIOD_T_LRA_DIV_2  0>;
 		qcom,wf-pattern-period-us = <5000>;
 		qcom,wf-brake-disable;
 	};
@@ -134,14 +132,14 @@
 	primitive_5 {
 		/* SLOW_RISE */
 		qcom,wf-vmax-mv = <2828>;
-		qcom,wf-pattern-data =  <0x03f  S_PERIOD_T_LRA_X_8  0>,
-					<0x1c0  S_PERIOD_T_LRA_DIV_2  0>,
-					<0x07f  S_PERIOD_T_LRA_X_8  0>,
-					<0x180  S_PERIOD_T_LRA_DIV_2  0>,
+		qcom,wf-pattern-data =  <0x09f  S_PERIOD_T_LRA_X_8  0>,
+					<0x160  S_PERIOD_T_LRA_X_2  0>,
 					<0x0bf  S_PERIOD_T_LRA_X_8  0>,
-					<0x140  S_PERIOD_T_LRA_DIV_2  0>,
+					<0x140  S_PERIOD_T_LRA_X_2  0>,
+					<0x0df  S_PERIOD_T_LRA_X_8  0>,
+					<0x120  S_PERIOD_T_LRA_X_2  0>,
 					<0x0ff  S_PERIOD_T_LRA_X_8  0>,
-					<0x100  S_PERIOD_T_LRA_DIV_2  0>;
+					<0x100  S_PERIOD_T_LRA_X_2  0>;
 		qcom,wf-pattern-period-us = <5000>;
 		qcom,wf-brake-disable;
 	};
@@ -150,13 +148,13 @@
 		/* QUICK_FALL */
 		qcom,wf-vmax-mv = <2828>;
 		qcom,wf-pattern-data =  <0x0ff  S_PERIOD_T_LRA_X_4  0>,
-					<0x100  S_PERIOD_T_LRA_DIV_4  0>,
+					<0x100  S_PERIOD_T_LRA_DIV_2  0>,
+					<0x0df  S_PERIOD_T_LRA_X_4  0>,
+					<0x120  S_PERIOD_T_LRA_DIV_2  0>,
 					<0x0bf  S_PERIOD_T_LRA_X_4  0>,
-					<0x140  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x07f  S_PERIOD_T_LRA_X_4  0>,
-					<0x180  S_PERIOD_T_LRA_DIV_4  0>,
-					<0x03f  S_PERIOD_T_LRA_X_4  0>,
-					<0x1c0  S_PERIOD_T_LRA_DIV_4  0>;
+					<0x140  S_PERIOD_T_LRA_DIV_2  0>,
+					<0x09f  S_PERIOD_T_LRA_X_4  0>,
+					<0x160  S_PERIOD_T_LRA_DIV_2  0>;
 		qcom,wf-pattern-period-us = <5000>;
 		qcom,wf-brake-disable;
 	};

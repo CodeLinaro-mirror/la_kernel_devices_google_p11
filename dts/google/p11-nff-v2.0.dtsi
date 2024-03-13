@@ -78,6 +78,9 @@
 
 	/* Always charge on SDP by ignoring ICL requests from USB stack */
 	google,sdp-icl-req-ignored;
+
+	/* Enable HVDCP3 (QC3) charger detection */
+	google,hvdcp3-detect-en;
 };
 
 &pm5100_qbg {
@@ -86,4 +89,8 @@
 
 &extcon_usb_shim {
 	usb-gate-supported;
+};
+
+&google_hvdcp {
+	status = "okay";
 };
