@@ -77,6 +77,11 @@
 				qcom,mdss-dsi-v-top-border = <0>;
 				qcom,mdss-dsi-v-bottom-border = <0>;
 
+				qcom,mdss-dsi-crit-on-command = [
+					15 01 00 00 00 00 02 fe 00 /* Page select */
+					39 00 00 00 00 00 05 2A 00 28 01 B9 /* Column start addr */
+				];
+
 				qcom,mdss-dsi-on-command = [
 					15 01 00 00 00 00 02 fe 00 /* Page select */
 					39 00 00 00 00 00 05 2A 00 28 01 B9 /* Column start addr */
