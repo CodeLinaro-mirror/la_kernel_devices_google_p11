@@ -1,7 +1,0 @@
-blocklist atomic64_test
-blocklist lkdtm
-blocklist locktorture
-blocklist rcutorture
-blocklist rtc-test
-blocklist test_user_copy
-blocklist torture

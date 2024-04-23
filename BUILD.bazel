@@ -42,7 +42,7 @@ P11_OVERLAYS = [
 
 define_sw5100_pixel_watch(
     name = "p11",
-    device_build_config = "build.config.p11_bazel",
+    device_build_config = "build.config.p11",
     device_defconfig_fragment = "p11_gki.fragment",
     device_external_modules = P11_EXTERNAL_MODULES,
     device_gki_modules = P11_GKI_MODULES,
