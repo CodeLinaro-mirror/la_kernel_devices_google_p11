@@ -83,10 +83,6 @@
 	qcom,iterm-ma = <45>;
 };
 
-&extcon_usb_shim {
-	usb-gate-supported;
-};
-
 &google_hvdcp {
 	status = "okay";
 };
