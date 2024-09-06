@@ -2,9 +2,6 @@
 
 """File containing information about kernel modules for p11."""
 
-P11_GKI_MODULES = [
-]
-
 P11_VENDOR_KERNEL_BOOT_MODULES = [
 ]
 

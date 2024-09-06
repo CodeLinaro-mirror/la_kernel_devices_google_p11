@@ -6,39 +6,20 @@ load(
 )
 load(
     "//private/google-modules/soc/msm:bazel/pixel_watch_utils.bzl",
-    "define_sw5100_pixel_watch",
+    "sw5100_pixel_watch_dist",
     "sw5100_pixel_watch_dtbo_image",
 )
 load(
-    ":modules.bzl",
-    "P11_GKI_MODULES",
+    ":dt_overlays.scl",
+    "P11_OVERLAYS",
+)
+load(
+    ":modules.scl",
     "P11_VENDOR_DLKM_BLOCKLIST_MODULES",
     "P11_VENDOR_DLKM_MODULES",
     "P11_VENDOR_KERNEL_BOOT_MODULES",
     "P11_VENDOR_KERNEL_BOOT_RECOVERY_MODULES",
 )
-
-P11_EXTERNAL_MODULES = [
-    "//private/msm-google-modules/bt:monaco_gki_modules",
-    "//private/msm-google-modules/wlan/platform:monaco_gki_modules",
-    "//private/msm-google-modules/wlan/qcacld-3.0:monaco_gki_qca_cld_wlan",
-    "//private/google-modules/soc/msm/bldr_log",
-    "//private/google-modules/soc/msm/wlan_mac",
-    "//private/google-modules/touch/parade_touch/tma525c",
-]
-
-P11_DTBS = [
-    "sw5100.dtb",
-]
-
-P11_OVERLAYS = [
-    "p11-nff-v1.1-overlay.dtbo",
-    "p11-nff-v2.0-overlay.dtbo",
-    "p11-proto-v1.0-overlay.dtbo",
-    "p11-proto-v0.0-overlay.dtbo",
-    "p11-evt-v1.0-overlay.dtbo",
-    "p11-dvt-v1.0-overlay.dtbo",
-]
 
 kernel_dtstree(
     name = "p11.dt",
@@ -56,14 +37,12 @@ sw5100_pixel_watch_dtbo_image(
     dtstree = ":p11.dt",
 )
 
-define_sw5100_pixel_watch(
-    name = "p11",
-    device_external_modules = P11_EXTERNAL_MODULES,
-    device_gki_modules = P11_GKI_MODULES,
+sw5100_pixel_watch_dist(
+    name = "sw5100_p11_dist",
+    device_name = "p11",
     device_vendor_dlkm_blocklist = P11_VENDOR_DLKM_BLOCKLIST_MODULES,
     device_vendor_dlkm_modules = P11_VENDOR_DLKM_MODULES,
     device_vendor_kernel_boot_modules = P11_VENDOR_KERNEL_BOOT_MODULES,
     device_vendor_kernel_boot_recovery_modules = P11_VENDOR_KERNEL_BOOT_RECOVERY_MODULES,
     dtbo_image = ":p11_dtbo",
-    dtbs = P11_DTBS,
 )

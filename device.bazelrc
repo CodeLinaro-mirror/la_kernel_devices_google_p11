@@ -2,4 +2,6 @@
 #
 # Copyright (C) 2024 Google LLC
 
-build:p11 --//private/google-modules/soc/msm:msm_kernel_build=//private/devices/google/p11:sw5100_p11
+# This is a placeholder so that --config=p11 can expand to something. It can
+# be replaced with a meaningful setting when the need arises.
+build:p11 --//private/google-modules/soc/msm:msm_kernel_build=//private/google-modules/soc/msm:sw5100
