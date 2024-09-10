@@ -1,5 +1,0 @@
-#
-# p11 specific modules loaded during first stage init from vendor_kernel_boot
-# (This list is concatenated with the platform common vendor_kernel_boot modules
-# lists from private/google-modules/soc/msm).
-#
