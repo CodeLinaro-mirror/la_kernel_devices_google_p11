@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 load(
-    "//private/google-modules/soc/msm:pixel_watch_utils.bzl",
+    "//private/google-modules/soc/msm:bazel/pixel_watch_utils.bzl",
     "define_sw5100_pixel_watch",
 )
 load(
