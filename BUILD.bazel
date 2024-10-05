@@ -13,16 +13,6 @@ load(
     "P11_VENDOR_KERNEL_BOOT_RECOVERY_MODULES",
 )
 
-filegroup(
-    name = "p11.dt-bindings",
-    srcs = glob([
-        "include/**",
-    ]),
-    visibility = [
-        "//private/devices/google/p11/dts:__pkg__",
-    ],
-)
-
 P11_EXTERNAL_MODULES = [
     "//private/msm-google-modules/bt:monaco_gki_modules",
     "//private/msm-google-modules/wlan/platform:monaco_gki_modules",
@@ -47,8 +37,6 @@ P11_OVERLAYS = [
 
 define_sw5100_pixel_watch(
     name = "p11",
-    device_build_config = "build.config.p11",
-    device_defconfig_fragment = "p11_gki.fragment",
     device_external_modules = P11_EXTERNAL_MODULES,
     device_gki_modules = P11_GKI_MODULES,
     device_tree_sources = "//private/devices/google/p11/dts:p11_dt_sources",

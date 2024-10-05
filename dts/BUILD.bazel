@@ -16,7 +16,6 @@ filegroup(
             "**/*.bzl",
         ],
     ) + [
-        "//private/devices/google/p11:p11.dt-bindings",
         "//private/google-modules/soc/msm:sw5100.dt-bindings",
     ],
     visibility = [
