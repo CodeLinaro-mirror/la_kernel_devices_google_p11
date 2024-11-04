@@ -13,6 +13,7 @@
 #include "p11-nfc.dtsi"
 #include "../google-dts-base/sw5100-mcu.dtsi"
 #include "p11-haptics.dtsi"
+#include "p11-battery.dtsi"
 
 &aliases {
 	hsuart1 = "/soc/qcom,qupv3_0_geni_se@4ac0000/qcom,qup_uart_a@4a9c000";
